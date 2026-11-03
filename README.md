@@ -277,7 +277,7 @@ A two-stage system was developed using:
 Despite data limitations, it achieved:
 
 - **77% Top-1 Accuracy**  
-- **98% Top-5 Accuracy**  
+- **98.1% Top-5 Accuracy**  
 - **0.76 Macro F1 Score**
 
 A strong baseline for:
