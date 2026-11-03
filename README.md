@@ -159,9 +159,9 @@ Final model saved as:
 
 | Metric | Score |
 |--------|--------|
-| Top-1 Accuracy | **~78%** |
+| Top-1 Accuracy | **77%** |
 | Top-5 Accuracy | **98.1%** |
-| Macro F1-Score | **~0.78** |
+| Macro F1-Score | **0.76** |
 | Test Accuracy | **0.75786** |
 
 ### 📌 Interpretation
@@ -276,9 +276,9 @@ A two-stage system was developed using:
 
 Despite data limitations, it achieved:
 
-- **~78% Top-1 Accuracy**  
+- **77% Top-1 Accuracy**  
 - **98% Top-5 Accuracy**  
-- **~0.78 Macro F1 Score**
+- **0.76 Macro F1 Score**
 
 A strong baseline for:
 
@@ -318,5 +318,5 @@ cattle-detection-classification/
 # 📬 Contact  
 
 **Arnav Saxena**  
-🔗 LinkedIn: https://www.linkedin.com/in/arnav-saxena-a9a217367  
+🔗 LinkedIn: https://www.linkedin.com/in/arnav-saxena-39113a3a0  
 📧 Email: **arnav12saxena@gmail.com**
