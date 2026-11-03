@@ -1,4 +1,6 @@
 # 🐄 Indian Cattle Breed Identification using YOLOv8x + EfficientNetV2-S  
+
+**Project period:** 2025  
 ### 🧬 A Two-Stage Computer Vision Pipeline for Fine-Grained Breed Classification
 
 This project presents a two-stage deep learning pipeline for **automatic identification of Indian indigenous cattle breeds** from real-world farm images.  
@@ -9,9 +11,9 @@ It integrates:
 
 Despite severe dataset issues and minimal high-quality crops, the classifier achieves:
 
-- **Top-1 Accuracy:** ~78%  
-- **Top-5 Accuracy:** ~98%  
-- **Macro F1-Score:** ~0.78  
+- **Top-1 Accuracy:** 77%  
+- **Top-5 Accuracy:** 98.1%  
+- **Macro F1-Score:** 0.76  
 
 ---
 
